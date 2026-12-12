@@ -1,1 +1,9 @@
+._*
+.DS_Store
+
 /XZEL_AD/claude_backups
+/3232TEST_AB/claude_backups
+
+# Arduino: your own MAC and IP addresses
+/XZEL_AD/network.h
+/XZEL_AD/build
